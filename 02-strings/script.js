@@ -15,19 +15,19 @@ console.log(name);
 
 let number;
 
-number = 8;
+number = 17;
 
 let text 
 
-text = "otto";
+text = "è un'età maggiorenne?";
 
 let bool;
 
+bool = false
 
 
-console.log(number); 
 
-console.log(text); 
+console.log(number, text, bool);  
 
 
 
